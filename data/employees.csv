@@ -1,0 +1,25 @@
+employee_id,employee_name,role,region_id,hire_date,annual_salary
+1,Tom Wilson,Sales Rep,1,2018-10-17,31000
+2,Omar Patel,Account Manager,2,2019-06-12,34000
+3,Zoe Moore,Store Manager,3,2019-12-01,31000
+4,Owen Moore,Sales Rep,4,2020-05-19,41000
+5,Olivia Nguyen,Account Manager,5,2019-03-14,30000
+6,Nina Patel,Store Manager,6,2022-05-10,37000
+7,Priya Thomas,Sales Rep,7,2021-04-11,34000
+8,Ana Hall,Account Manager,8,2021-04-22,47000
+9,Raj Brown,Store Manager,1,2021-08-10,43000
+10,Noah Anderson,Sales Rep,2,2021-02-21,35000
+11,Omar Miller,Account Manager,3,2021-03-04,33000
+12,Noah Smith,Store Manager,4,2021-04-04,42000
+13,Owen King,Sales Rep,5,2021-07-21,40000
+14,Leo Nguyen,Account Manager,6,2022-07-16,39000
+15,Liam Miller,Store Manager,7,2018-12-20,29000
+16,Omar Taylor,Sales Rep,8,2020-07-19,29000
+17,Ava Miller,Account Manager,1,2018-11-28,40000
+18,Chen Kim,Store Manager,2,2018-11-24,37000
+19,Yuki Moore,Sales Rep,3,2022-09-06,44000
+20,Ana Young,Account Manager,4,2020-04-30,28000
+21,Zoe Miller,Store Manager,5,2021-06-21,31000
+22,Raj Wilson,Sales Rep,6,2021-08-04,43000
+23,Maya Young,Account Manager,7,2018-02-27,47000
+24,Lucas Hall,Store Manager,8,2020-06-04,42000

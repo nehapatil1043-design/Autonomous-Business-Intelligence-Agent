@@ -1,0 +1,61 @@
+product_id,product_name,category,subcategory,supplier_id,unit_price,unit_cost,launch_date
+1,Electronics Phones 001,Electronics,Phones,2,288.96,201.14,2022-08-06
+2,Electronics Laptops 002,Electronics,Laptops,10,198.84,144.23,2022-08-06
+3,Electronics Audio 003,Electronics,Audio,11,249.01,172.09,2021-07-21
+4,Electronics Accessories 004,Electronics,Accessories,10,118.55,59.52,2021-05-20
+5,Electronics Phones 005,Electronics,Phones,10,823.96,574.67,2022-04-11
+6,Electronics Laptops 006,Electronics,Laptops,7,808.81,533.21,2021-11-18
+7,Electronics Audio 007,Electronics,Audio,3,118.57,81.48,2021-03-22
+8,Electronics Accessories 008,Electronics,Accessories,11,319.89,228.47,2022-01-31
+9,Electronics Phones 009,Electronics,Phones,7,522.25,342.9,2022-01-23
+10,Electronics Laptops 010,Electronics,Laptops,8,193.88,120.65,2021-01-22
+11,Home Cookware 011,Home & Kitchen,Cookware,4,39.45,29.15,2021-10-13
+12,Home Appliances 012,Home & Kitchen,Appliances,10,42.04,24.33,2021-02-10
+13,Home Decor 013,Home & Kitchen,Decor,6,51.13,33.54,2022-04-09
+14,Home Cookware 014,Home & Kitchen,Cookware,12,255.77,156.99,2022-04-11
+15,Home Appliances 015,Home & Kitchen,Appliances,4,282.36,142.98,2021-04-27
+16,Home Decor 016,Home & Kitchen,Decor,10,26.21,16.49,2022-05-21
+17,Home Cookware 017,Home & Kitchen,Cookware,11,33.11,17.97,2021-12-17
+18,Home Appliances 018,Home & Kitchen,Appliances,6,191.85,116.39,2021-11-09
+19,Home Decor 019,Home & Kitchen,Decor,9,52.48,31.56,2022-03-18
+20,Home Cookware 020,Home & Kitchen,Cookware,5,26.0,20.0,2021-03-24
+21,Fashion Apparel 021,Fashion,Apparel,6,251.29,144.35,2022-05-05
+22,Fashion Footwear 022,Fashion,Footwear,4,298.0,208.82,2022-06-30
+23,Fashion Bags 023,Fashion,Bags,9,69.04,36.38,2021-07-10
+24,Fashion Apparel 024,Fashion,Apparel,2,247.1,137.55,2021-11-16
+25,Fashion Footwear 025,Fashion,Footwear,10,46.12,25.34,2022-02-10
+26,Fashion Bags 026,Fashion,Bags,1,217.11,152.29,2022-06-15
+27,Fashion Apparel 027,Fashion,Apparel,4,65.76,43.63,2022-03-16
+28,Fashion Footwear 028,Fashion,Footwear,8,121.35,74.8,2021-03-01
+29,Fashion Bags 029,Fashion,Bags,3,21.92,12.98,2021-12-12
+30,Fashion Apparel 030,Fashion,Apparel,9,29.28,19.46,2021-03-14
+31,Beauty Skincare 031,Beauty,Skincare,4,16.51,10.94,2022-10-10
+32,Beauty Haircare 032,Beauty,Haircare,8,26.61,13.47,2022-02-18
+33,Beauty Fragrance 033,Beauty,Fragrance,6,139.44,100.28,2021-12-04
+34,Beauty Skincare 034,Beauty,Skincare,4,13.01,8.29,2021-12-07
+35,Beauty Haircare 035,Beauty,Haircare,2,131.83,83.39,2022-02-05
+36,Beauty Fragrance 036,Beauty,Fragrance,12,21.43,13.84,2021-08-21
+37,Beauty Skincare 037,Beauty,Skincare,4,34.14,24.97,2021-01-16
+38,Beauty Haircare 038,Beauty,Haircare,7,117.76,77.15,2021-04-09
+39,Beauty Fragrance 039,Beauty,Fragrance,8,13.95,8.07,2022-04-16
+40,Beauty Skincare 040,Beauty,Skincare,9,62.03,44.37,2022-05-24
+41,Sports Fitness 041,Sports,Fitness,8,28.45,16.06,2022-10-04
+42,Sports Outdoor 042,Sports,Outdoor,2,22.23,13.42,2022-01-24
+43,Sports Team Sports 043,Sports,Team Sports,6,357.85,210.7,2022-07-20
+44,Sports Fitness 044,Sports,Fitness,8,551.04,354.99,2021-07-23
+45,Sports Outdoor 045,Sports,Outdoor,12,47.85,26.13,2022-10-18
+46,Sports Team Sports 046,Sports,Team Sports,4,22.83,17.76,2021-11-01
+47,Sports Fitness 047,Sports,Fitness,2,444.58,333.18,2022-06-09
+48,Sports Outdoor 048,Sports,Outdoor,2,447.35,263.25,2021-12-30
+49,Sports Team Sports 049,Sports,Team Sports,5,292.22,176.68,2022-04-09
+50,Sports Fitness 050,Sports,Fitness,9,27.16,15.58,2022-06-07
+51,Office Furniture 051,Office,Furniture,12,301.1,160.9,2021-06-18
+52,Office Stationery 052,Office,Stationery,11,195.32,107.46,2021-04-18
+53,Office Tech 053,Office,Tech,9,75.63,41.97,2022-09-05
+54,Office Furniture 054,Office,Furniture,12,23.16,17.88,2022-06-29
+55,Office Stationery 055,Office,Stationery,6,50.5,25.45,2021-04-11
+56,Office Tech 056,Office,Tech,4,16.64,11.48,2021-04-03
+57,Office Furniture 057,Office,Furniture,4,10.7,7.43,2021-12-21
+58,Office Stationery 058,Office,Stationery,6,70.18,50.89,2021-05-20
+59,Office Tech 059,Office,Tech,2,121.62,65.27,2022-06-02
+60,Office Furniture 060,Office,Furniture,7,10.79,6.6,2022-10-12

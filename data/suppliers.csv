@@ -1,0 +1,13 @@
+supplier_id,supplier_name,country,lead_time_days,reliability_score
+1,Apex Supply Co.,USA,7,0.79
+2,Borealis Supply Co.,Vietnam,38,0.91
+3,Cobalt Supply Co.,India,20,0.93
+4,Delta Supply Co.,USA,36,0.98
+5,Everest Supply Co.,India,28,0.83
+6,Fulcrum Supply Co.,Mexico,32,0.84
+7,Granite Supply Co.,China,31,0.86
+8,Horizon Supply Co.,Vietnam,11,0.8
+9,Ion Supply Co.,USA,17,0.78
+10,Juniper Supply Co.,Mexico,21,0.86
+11,Keystone Supply Co.,Mexico,22,0.8
+12,Lumen Supply Co.,Germany,6,0.91
